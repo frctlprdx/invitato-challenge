@@ -1,0 +1,56 @@
+@import "tailwindcss";
+html,
+body,
+#root {
+  width: 100%;
+}
+
+.noto-serif-100 {
+  font-family: "Noto Serif", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+.noto-serif-200 {
+  font-family: "Noto Serif", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+.noto-serif-300 {
+  font-family: "Noto Serif", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+.noto-serif-400 {
+  font-family: "Noto Serif", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.noto-serif-500 {
+  font-family: "Noto Serif", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.noto-serif-600 {
+  font-family: "Noto Serif", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.noto-serif-700 {
+  font-family: "Noto Serif", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.noto-serif-800 {
+  font-family: "Noto Serif", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+.noto-serif-900 {
+  font-family: "Noto Serif", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+.noto-serif-italic {
+  font-family: "Noto Serif", sans-serif;
+  font-style: italic;
+}
